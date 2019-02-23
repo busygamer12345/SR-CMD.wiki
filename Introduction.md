@@ -34,7 +34,7 @@ This is used to put the value of a variable to a string. To do this, enter the v
 
 Parsers are micro-commands inside a percent block which can be passed a argument
 
-All parsers must have a fixed syntax described here: `%@PARSERNAME:ID;ARGUMENT%.
+All parsers must have a fixed syntax described here: `%@PARSERNAME:ID;ARGUMENT%`.
 A parser must start with a `@` and followed by the parser name, this is followed by a colon (`:`) and the id, which can be any string or int, instances of parsers with the same ID will reduce processing time by replacing every id with the result of the parser, instead of one-by-one. Then that is followed by a semicolon (`;`) and the argument, which can only be non-number/string due to nothing! The percent literal is replaced with the result of the parser
 
 eg: `PRINT Your_name_is_%INPUT:0;What_is_your_name?%` 
